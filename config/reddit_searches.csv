@@ -1,0 +1,18 @@
+search_name,query,enabled
+texas_general,"Texas insurance",Yes
+texas_claim_denial,"Texas insurance claim denied",Yes
+texas_claim_delay,"Texas insurance claim delay",Yes
+texas_premium,"Texas insurance premium increase",Yes
+texas_nonrenewal,"Texas insurance nonrenewal",Yes
+texas_cancellation,"Texas insurance cancelled",Yes
+texas_homeowners,"Texas homeowners insurance",Yes
+texas_auto,"Texas auto insurance",Yes
+texas_health,"Texas health insurance",Yes
+texas_renters,"Texas renters insurance",Yes
+state_farm,"State Farm Texas insurance",Yes
+progressive,"Progressive Texas insurance",Yes
+farmers,"Farmers Texas insurance",Yes
+allstate,"Allstate Texas insurance",Yes
+geico,"GEICO Texas insurance",Yes
+travelers,"Travelers Texas insurance",Yes
+bcbstx,"Blue Cross Blue Shield Texas",Yes

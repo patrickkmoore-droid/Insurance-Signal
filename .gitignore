@@ -1,0 +1,35 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated outputs
+outputs/
+
+# Node / Devvit dependencies and builds
+node_modules/
+devvit/tdi-insurance-signal/node_modules/
+devvit/tdi-insurance-signal/dist/
+devvit/tdi-insurance-signal/public/*.js
+devvit/tdi-insurance-signal/public/*.js.map
+
+# Logs
+*.log
+npm-debug.log*
+
+data/
+evaluation/
+devvit/

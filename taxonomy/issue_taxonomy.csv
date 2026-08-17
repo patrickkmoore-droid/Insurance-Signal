@@ -1,0 +1,21 @@
+category,subcategory,definition
+Claims,Claim denial,Carrier denies all or part of an insurance claim.
+Claims,Claim delay,Consumer reports unreasonable delay or lack of progress in claim handling.
+Claims,Low payment or settlement,Consumer disputes the amount offered or paid for a claim.
+Claims,Adjuster issue,Complaint specifically involving an adjuster's conduct communication or handling.
+Claims,Appraisal dispute,Dispute involving the insurance appraisal process or appraisal outcome.
+Claims,Coverage dispute,Disagreement or uncertainty about whether a policy covers a loss or expense.
+Underwriting,Cancellation,Existing policy is terminated before its scheduled expiration.
+Underwriting,Nonrenewal,Carrier declines to renew a policy at the end of its term.
+Underwriting,Refusal to insure,Consumer reports being unable to obtain coverage from a carrier.
+Underwriting,Inspection issue,Issue involving an insurer inspection or inspection requirement.
+Underwriting,Roof or property condition,Underwriting action involving roof age condition or another property characteristic.
+Rates,Premium increase,Consumer reports an increase in the price or premium of insurance.
+Rates,Surcharge,Consumer reports an additional charge tied to a specific risk event violation claim or characteristic.
+Service,Billing issue,Problem involving payment withdrawal refund balance autopay or other billing activity.
+Service,Unable to contact carrier,Consumer reports repeated unsuccessful attempts to obtain a response from the carrier.
+Service,Agent issue,Complaint primarily concerning an insurance agent or agency.
+Service,Customer service issue,Other significant service or communication problem not better classified elsewhere.
+Fraud,Possible fraud or scam,Post describes suspected insurance fraud impersonation deceptive solicitation or insurance-related scam activity.
+Regulatory Gap,Potential issue outside regulator authority,Insurance-related consumer harm may fall partly or wholly outside regulator's existing regulatory authority and may warrant monitoring.
+Other,Other insurance issue,Relevant insurance issue that cannot reasonably be assigned to another approved category.
